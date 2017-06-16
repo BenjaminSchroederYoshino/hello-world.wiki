@@ -13,7 +13,7 @@ _the rockin' to the bang bang boogie say up jumps the boogie_
 * Doin more things
 * Stop doin things, dude!
 
-The 3 things of happiness:
-1 Wait, already got
-2 Ahmm, wait
-3 ... what were we talking about
+The 3 ways to happiness:
+1. Wait, already got it..
+2. Ahmm, wait..
+3. ... what were we talking about?
