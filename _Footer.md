@@ -1,0 +1,1 @@
+Footer for feet other foot like body parts
